@@ -21,7 +21,6 @@ jobs:
       - run: uname -a
       - run: cat /etc/os-release
       - run: echo $GITHUB_SHA
-      - run: false
       - run: echo $GITHUB_REF
       - run: echo $GITHUB_REPOSITORY
       - run: echo $GITHUB_ACTOR
