@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@v6
+      - run: export PERSON_NAME="John Doe"
+      - run: echo "Hello $PERSON_NAME"
       - run: uname -a
       - run: cat /etc/os-release
       - run: echo $GITHUB_SHA
