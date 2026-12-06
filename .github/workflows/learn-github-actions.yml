@@ -18,6 +18,7 @@ jobs:
       - uses: actions/checkout@v6
       - run: echo "John Doe" > ./person_name.txt
       - run: PERSON_NAME=$(cat ./person_name.txt) && echo "Hello $PERSON_NAME"
+      - run: PERSON_NAME=$(cat ./person_name.txt); echo "Hello $PERSON_NAME"
       - run: echo $GITHUB_SHA
       - run: echo $GITHUB_REF
       - run: echo $GITHUB_REPOSITORY
