@@ -11,4 +11,14 @@ jobs:
           node-version: '24'
       - run: npm install -g bats
       - run: bats -v
+
+  show-info:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v6
+      - run: uname -a
       - run: cat /etc/os-release
+      - run: echo $GITHUB_SHA
+      - run: echo $GITHUB_REF
+      - run: echo $GITHUB_REPOSITORY
+      - run: echo $GITHUB_ACTOR
