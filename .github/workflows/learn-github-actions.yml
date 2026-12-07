@@ -1,6 +1,9 @@
 name: Workflow to Learn Github Actions
 run-name: ${{ github.actor }} is learning GitHub Actions
-on: [push, workflow_dispatch]
+# on: [push, workflow_dispatch]
+on:
+  push:
+  workflow_dispatch:
 jobs:
   check-bats-version:
     runs-on: ubuntu-slim
