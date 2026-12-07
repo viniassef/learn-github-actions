@@ -9,11 +9,11 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '24'
-      - run: npm install -g bats
-      - run: bats -v
+      # - uses: actions/setup-node@v7
+      #   with:
+      #     node-version: '24'
+      # - run: npm install -g bats
+      # - run: bats -v
 
   show-info:
     runs-on: ubuntu-slim
