@@ -7,6 +7,10 @@ on:
 jobs:
   notify:
     runs-on: ubuntu-latest
+
+    permissions:
+      security-events: write
+
     steps:
       - name: Send Telegram message
         env:
