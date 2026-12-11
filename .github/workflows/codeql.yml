@@ -32,6 +32,7 @@ jobs:
       # required for all workflows
       # Personal note: required for all workflows running CodeQL
       security-events: write
+      pull-requests: write
 
       # required to fetch internal or private CodeQL packs
       packages: read
