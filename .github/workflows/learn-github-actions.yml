@@ -26,3 +26,4 @@ jobs:
       - run: echo $GITHUB_REF
       - run: echo $GITHUB_REPOSITORY
       - run: echo $GITHUB_ACTOR
+      - run: scripts/myscript.bash
