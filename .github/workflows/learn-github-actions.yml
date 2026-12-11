@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-slim
 
     permissions:
-      security-events: write
+      contents: read  # job is only reading the code base.
 
     steps:
       - uses: actions/checkout@v6
@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-slim
 
     permissions:
-      security-events: write
+      contents: read  # job is only reading the code base.
 
     steps:
       - uses: actions/checkout@v6

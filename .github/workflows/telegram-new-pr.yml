@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
 
     permissions:
-      security-events: write
+      contents: read  # job is only reading the code base.
 
     steps:
       - name: Send Telegram message
